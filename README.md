@@ -1,6 +1,6 @@
 # lost in a city
 
-A dark cyberpunk theme for VS Code: the colors you see at night in a futuristic city.
+A soft, dark cyberpunk aesthetic-inspired theme for VS Code: the colors you'd see at night in a futuristic city.
 
 A deep violet-black background lit by soft neon: **light pink**, **light blue** and **light purple**, with warm apricot strings. Nothing glares, so the code stays easy to read for hours.
 
