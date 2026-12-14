@@ -1,0 +1,21 @@
+{
+  "name": "lost-in-a-city",
+  "displayName": "lost in a city",
+  "description": "The colors you see at night in a futuristic city",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "lost in a city",
+        "uiTheme": "vs-dark",
+        "path": "./themes/lost in a city-color-theme.json"
+      }
+    ]
+  }
+}
